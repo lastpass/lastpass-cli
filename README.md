@@ -54,6 +54,16 @@ sudo yum install openssl libcurl libxml2 pinentry xclip openssl-devel libxml2-de
 ```
 
 
+#### openSUSE
+
+* To build from source: Install the needed build dependencies, and then follow
+  instructions in the 'Building' section. Requires CMake 3.10 or newer.
+
+```
+sudo zypper install bash-completion ca-certificates cmake gcc gcc-c++ libcurl-devel libopenssl-devel libxml2-devel make pkg-config xclip
+```
+
+
 #### Debian/Ubuntu
 
 * Install the needed build dependencies, and then follow instructions in
@@ -187,6 +197,10 @@ Otherwise, from the build directory:
 Install `asciidoc` and `xsltproc` if they are not already installed.
 
     $ sudo apt-get install asciidoc xsltproc
+
+On openSUSE:
+
+    $ sudo zypper install asciidoc libxslt-tools
 
 On macOS:
 
